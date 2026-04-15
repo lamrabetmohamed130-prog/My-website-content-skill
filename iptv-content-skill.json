@@ -1,0 +1,99 @@
+{
+  "project": "Streaming Website Content Skill",
+  "language": "en/ar-mix",
+  "brand_style": "premium, modern, sales-focused, SEO optimized",
+
+  "apps": [
+    {
+      "name": "TiviMate",
+      "code": "272483",
+      "link": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv"
+    },
+    {
+      "name": "Smarters Player Lite",
+      "code": "78522",
+      "link": "https://apps.apple.com/fr/app/smarters-player-lite/id1628995509"
+    },
+    {
+      "name": "IBO Player Pro",
+      "code": "481220",
+      "link": "https://apps.apple.com/fr/app/ibo-pro-player/id6449647925"
+    },
+    {
+      "name": "Hot Player",
+      "code": "395800",
+      "link": "https://apps.apple.com/fr/app/hot-player/id6695762404"
+    }
+  ],
+
+  "site_structure": {
+    "pages": [
+      "home",
+      "pricing",
+      "free_trial",
+      "blog",
+      "setup_guide",
+      "contact",
+      "faq"
+    ]
+  },
+
+  "cta_blocks": [
+    "Get your Free 24-Hour Trial now",
+    "Try before you subscribe – instant activation",
+    "Contact us on WhatsApp for fast support",
+    "Limited-time offer available today"
+  ],
+
+  "content_rules": {
+    "tone": "premium, persuasive, trust-building",
+    "repeat_cta_frequency": "every 15-20%",
+    "seo_focus": true,
+    "readability": "high",
+    "avoid_repetition": true
+  },
+
+  "blog_generator_template": {
+    "intro": "Explain the topic clearly and attract attention",
+    "value_section": "Explain benefits and features",
+    "apps_section": "Show supported apps + install links + codes",
+    "pricing_section": "Explain standard vs offer pricing",
+    "trial_section": "Mention free trial availability",
+    "faq_section": "Generate 15-20 FAQs",
+    "closing": "Strong CTA + urgency message"
+  },
+
+  "faq_auto_generator": {
+    "count": 20,
+    "style": "short + direct + SEO friendly",
+    "topics": [
+      "setup",
+      "devices",
+      "trial",
+      "support",
+      "quality",
+      "payment",
+      "refund",
+      "apps",
+      "vpn",
+      "updates"
+    ]
+  },
+
+  "referral_system": {
+    "enabled": true,
+    "description": "Users can refer friends and receive rewards when they subscribe"
+  },
+
+  "support": {
+    "telegram": "@eglass_services",
+    "whatsapp": "+44 7428 919526",
+    "availability": "24/7"
+  },
+
+  "seo_blocks": {
+    "keywords_style": "long-tail + UK focused + IPTV related",
+    "meta_description_template": "Best streaming service guide with apps, setup, trial and pricing comparison",
+    "title_template": "Premium Streaming Guide 2026 | Setup, Apps & Free Trial"
+  }
+}
